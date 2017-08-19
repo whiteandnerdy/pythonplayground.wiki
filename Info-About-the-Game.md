@@ -6,3 +6,5 @@ The pygame library is not included.  You'll have to install it manually before t
 
 `pip install pygame`
 
+To execute the game:
+`python shoot-em-up.py` or `python3 shoot-em-up.py`

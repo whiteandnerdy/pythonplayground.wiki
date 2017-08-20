@@ -9,7 +9,7 @@ The pygame library is not included.  You'll have to install it manually before t
 To execute the game:
 `python shoot-em-up.py` or `python3 shoot-em-up.py`
 
-[right] = walk right
-[left] = walk left
-[space] = jump
-[lshift] = shoot
+* [right] = walk right
+* [left] = walk left
+* [space] = jump
+* [left_shift] = shoot
